@@ -1,0 +1,37 @@
+
+<%- include('../partials/header',{title:'Add Supervisor'}) %>
+
+<div class="form-card narrow">
+
+    <h1>Add New Supervisor</h1>
+
+    <form method="POST" action="/admin/supervisors">
+
+        <label>First Name</label>
+        <input type="text" name="first_name" required>
+
+        <label>Last Name</label>
+        <input type="text" name="last_name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+
+        <label>Phone Number</label>
+        <input type="text" name="phone_number" required>
+
+        <label>Password</label>
+        <input type="password" name="password"
+               minlength="8" required>
+
+        <label>Option Code</label>
+        <input type="text" name="option_code">
+
+        <button type="submit" class="btn full">
+            Save Supervisor
+        </button>
+
+    </form>
+
+</div>
+
+<%- include('../partials/footer') %>
